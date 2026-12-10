@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebastián Serrato</title>
+<meta name="claude:search" content="Página web personal y portafolio de un estudiante de ingeniería electrónica y emprendedor de tecnología e inteligencia artificial. Muestra quién es, qué hace, su agencia de automatizaciones, sus proyectos de electrónica y software con fotos, y enlaces para contactarlo. Estilo oscuro con trazos de cobre que recuerdan una placa de circuito impreso.">
+<meta name="description" content="Sebastián Serrato (Sebas): estudiante de Ingeniería Electrónica en la Universidad Surcolombiana y cofundador de Efiora, agencia de automatizaciones con IA. Proyectos, servicios y contacto.">
+<meta property="og:title" content="Sebastián Serrato · Electrónica, IA y empresas">
+<meta property="og:description" content="Documento en público mi camino de cero a empresario de tecnología e IA.">
+<meta property="og:image" content="https://serrato5.github.io/img/og.jpg">
+<meta property="og:url" content="https://serrato5.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://serrato5.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sebastián Serrato Ramírez","alternateName":"Sebas","url":"https://serrato5.github.io/","image":"https://serrato5.github.io/img/sebas.jpg","jobTitle":"Cofundador y CMO de Efiora","email":"mailto:serratoramirezsebastian5@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Neiva","addressRegion":"Huila","addressCountry":"CO"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Surcolombiana"},"worksFor":{"@type":"Organization","name":"Efiora","url":"https://www.efioraagency.com"},"sameAs":["https://www.linkedin.com/in/sebaserrato","https://www.instagram.com/sebaserratooo","https://github.com/Serrato5","https://www.youtube.com/@sebastianserratoramirez"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cercano, con energía, honesto; un estudiante que construye en público.
+   IDEA: la página se comporta como una placa de circuito: trazos de cobre que conectan todo lo que hago.
+   PICTURE: una placa dibujada en SVG con un chip central "SS" y pistas que salen hacia IA, electrónica, web y empresas.
+   COLOUR and TYPE: fondo casi negro de máscara de soldadura, cobre #d98a4e como acento, blanco; Space Grotesk + Inter.
+   LAYOUT: héroe a lo ancho con la placa, bandas completas, rejilla de proyectos, contacto al final. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f3ee,#0e100f);--bg2:light-dark(#ece6dc,#151917);--ink:light-dark(#14110e,#f2efe9);--mute:light-dark(#5d564d,#a7a39b);--cu:light-dark(#b0612a,#e0955a);--line:light-dark(#d9d0c3,#262b28);--card:light-dark(#fffdf9,#131614)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:14px}
+p{margin:0 0 14px;max-width:66ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--cu)}
+.btn.fill{background:var(--cu);color:#140d07}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.logo{font:700 19px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}.logo b{color:var(--cu)}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{text-decoration:none;color:var(--mute);padding:10px 10px;font-size:15px;border-radius:8px}.links a:hover{color:var(--ink)}
+@media(max-width:760px){.links{display:none}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#inicio">Sebas<b>.</b></a>
+  <div class="links"><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Qué hago</a><a href="#efiora">Efiora</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></div>
+  <a class="btn fill" href="#contacto" style="min-height:40px;padding:0 16px;font-size:15px">Hablemos</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;max-width:1180px;margin:0 auto}
+.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em;margin:10px 0 18px}
+.kick{color:var(--cu);font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.pic{position:relative;margin:0;width:100%;max-width:440px;justify-self:end;aspect-ratio:4/5;padding:9%}
+.trc{position:absolute;inset:0;width:100%;height:100%}
+.tr path{fill:none;stroke:var(--cu);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.8}
+.pulse{fill:none;stroke:#ffd7b0;stroke-width:3.4;stroke-linecap:round;stroke-dasharray:14 400;animation:run 3.6s linear infinite}
+@keyframes run{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}
+.pad circle{fill:var(--cu);stroke:var(--bg);stroke-width:3}
+.pic img{position:relative;display:block;width:100%;height:100%;object-fit:cover;border-radius:26px;border:3px solid var(--cu);box-shadow:0 30px 60px -24px rgba(0,0,0,.55)}
+.chip{position:absolute;background:var(--ink);color:var(--bg);font:600 14px Inter,sans-serif;padding:8px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.c1{top:14%;left:-4%}.c2{top:46%;right:-6%}.c3{bottom:18%;left:-6%}.c4{bottom:3%;right:4%;background:var(--cu);color:#140d07}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.pic{justify-self:center;max-width:380px}}
+@media(max-width:600px){.c1{left:0}.c2{right:0}.c3{left:0}.chip{font-size:13px;padding:7px 12px}}
+</style>
+<header class="band" id="inicio">
+<div class="hero">
+  <div>
+    <span class="kick">Ingeniería electrónica · IA · Empresas</span>
+    <h1>Hola, soy Sebastián Serrato.</h1>
+    <p class="lead">Estudio Ingeniería Electrónica en la Universidad Surcolombiana (Neiva, Colombia) y soy cofundador de <strong>Efiora</strong>, una agencia de automatizaciones con IA. Estoy documentando en público mi camino de cero a empresario de tecnología, y ayudando a otros a salir adelante en el proceso.</p>
+    <div class="cta"><a class="btn fill" href="#proyectos">Ver mis proyectos</a><a class="btn" href="#contacto">Trabajemos juntos</a></div>
+  </div>
+  <figure class="pic">
+    <svg class="trc" viewBox="0 0 400 480" aria-hidden="true">
+      <g class="tr"><path d="M80 120 H30 V40"/><path d="M80 240 H14"/><path d="M80 360 H40 V450"/><path d="M320 140 H372 V60"/><path d="M320 260 H388"/><path d="M320 380 H360 V460"/><path d="M160 60 V12"/><path d="M250 60 V30 H300"/><path d="M160 420 V470"/></g>
+      <path class="pulse" d="M80 120 H30 V40"/><path class="pulse" style="animation-delay:-1.4s" d="M320 380 H360 V460"/><path class="pulse" style="animation-delay:-2.5s" d="M250 60 V30 H300"/><path class="pulse" style="animation-delay:-.7s" d="M80 240 H14"/>
+      <g class="pad"><circle cx="30" cy="40" r="7"/><circle cx="14" cy="240" r="7"/><circle cx="40" cy="450" r="7"/><circle cx="372" cy="60" r="7"/><circle cx="388" cy="260" r="7"/><circle cx="360" cy="460" r="7"/><circle cx="160" cy="12" r="7"/><circle cx="300" cy="30" r="7"/><circle cx="160" cy="470" r="7"/></g>
+    </svg>
+    <img src="img/sebas.jpg" alt="Foto de Sebastián Serrato" width="800" height="1000">
+    <span class="chip c1">IA y automatización</span><span class="chip c2">Electrónica</span><span class="chip c3">Web y apps</span><span class="chip c4">Efiora · cofundador</span>
+  </figure>
+</div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);background:var(--bg2)}
+.facts div{padding:22px max(2vw,14px);border-left:1px solid var(--line)}.facts div:first-child{border-left:0}
+.facts b{display:block;font:700 clamp(26px,3.4vw,40px) "Space Grotesk",sans-serif;color:var(--cu)}.facts span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="facts" aria-label="Datos rápidos">
+  <div><b>6.º</b><span>semestre de Ingeniería Electrónica</span></div>
+  <div><b>20+</b><span>proyectos públicos en GitHub</span></div>
+  <div><b>1</b><span>agencia de IA cofundada: Efiora</span></div>
+  <div><b>1 año</b><span>gestionando redes y editando contenido</span></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.road{list-style:none;margin:0;padding:0;border-left:2px solid var(--cu)}
+.road li{position:relative;padding:0 0 22px 24px}.road li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cu)}
+.road b{font-family:"Space Grotesk",sans-serif;font-size:18px;display:block}.road span{color:var(--mute)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="sobre-mi"><div class="wrap two">
+  <div>
+    <h2>Salí de cero y estoy construyendo en grande.</h2>
+    <p>Tengo 19 años, soy de Neiva (Huila) y trabajo, estudio y emprendo al mismo tiempo. Me pago la universidad trabajando, y cada proyecto que hago lo documento para que otros aprendan conmigo.</p>
+    <p>Uso inteligencia artificial todos los días para diseñar, programar y automatizar. No lo escondo: saber trabajar con IA es justo lo que me permite construir rápido, y es lo que le ofrezco a mis clientes.</p>
+    <p>Mi meta es clara: crear muchas empresas exitosas de tecnología e IA y ayudar a más gente a salir adelante y ganar dinero haciendo lo que sabe.</p>
+  </div>
+  <ol class="road" aria-label="Mi camino">
+    <li><b>Trabajo desde joven · 2023 – hoy</b><span>Operaciones y seguimiento de datos para un cliente privado: disciplina, horarios rigurosos y registros con formularios.</span></li>
+    <li><b>Ingeniería Electrónica · USCO · 2024 – hoy</b><span>Sistemas embebidos, circuitos analógicos, instrumentación y programación. Hoy en 6.º semestre.</span></li>
+    <li><b>Yararaka Hotel Boutique · 2024</b><span>Especialista en redes y creador gráfico: piezas de marca con IA y manejo de la comunidad.</span></li>
+    <li><b>Deluxev · cofundador · 2025 – 2026</b><span>Gestor de redes y crecimiento: reels, calendarios de contenido, analítica y respuestas automatizadas.</span></li>
+    <li><b>Efiora · cofundador y CMO · hoy</b><span>Agencia de agentes de IA, automatizaciones y páginas web.</span></li>
+    <li><b>Certificaciones</b><span>Gestor de redes sociales (Meta) · Relaciones interpersonales · Congreso Internacional de Riesgo Financiero.</span></li>
+  </ol>
+</div></section>
+
+<style>
+.srv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.srv article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.srv svg{width:40px;height:40px;stroke:var(--cu);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.srv h3{font-size:20px;margin-bottom:8px}.srv p{color:var(--mute);font-size:15px;margin:0}
+@media(max-width:980px){.srv{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.srv{grid-template-columns:1fr}}
+</style>
+<section class="band" id="servicios" style="background:var(--bg2)"><div class="wrap">
+  <h2>Qué hago</h2>
+  <p class="lead">Cuatro cosas que conecto en cada proyecto.</p>
+  <div class="srv">
+    <article><svg viewBox="0 0 40 40"><rect x="10" y="10" width="20" height="20" rx="3"/><path d="M15 4v6M25 4v6M15 30v6M25 30v6M4 15h6M4 25h6M30 15h6M30 25h6"/><path d="M16 23l3-7 3 7M17 21h4M25 16v7"/></svg><h3>Automatización con IA</h3><p>Agentes de IA y flujos en n8n que hacen el trabajo repetitivo de un negocio: atención, seguimiento, reportes.</p></article>
+    <article><svg viewBox="0 0 40 40"><rect x="4" y="7" width="32" height="24" rx="3"/><path d="M4 13h32M14 35h12M20 31v4M12 20l-3 3 3 3M28 20l3 3-3 3"/></svg><h3>Páginas web y apps</h3><p>Sitios y aplicaciones que construyo apoyándome en IA, rápidos y listos para vender.</p></article>
+    <article><svg viewBox="0 0 40 40"><path d="M4 20h7l3-8 5 16 4-12 3 4h10"/><circle cx="20" cy="20" r="16"/></svg><h3>Electrónica</h3><p>Sistemas embebidos (ESP32, Arduino, PIC, PSoC), instrumentación, acondicionamiento de señales y PCB.</p></article>
+    <article><svg viewBox="0 0 40 40"><path d="M6 30l9-9 6 6 13-13"/><path d="M26 14h8v8"/><path d="M6 36h28"/></svg><h3>Marketing y redes</h3><p>Estrategia, contenido y edición de video y foto para que una marca crezca y consiga clientes.</p></article>
+  </div>
+</div></section>
+
+<style>
+.ef{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--cu);color:#140d07;border-radius:28px;padding:clamp(28px,5vw,60px)}
+.ef h2{color:#140d07}.ef p{color:#2a1a0c}.ef ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.ef li{background:#140d07;color:#f6e3d1;border-radius:14px;padding:14px 18px;font-weight:500}.ef li b{color:#e0955a}
+.ef .btn{border-color:#140d07;color:#140d07;margin-top:8px}
+@media(max-width:820px){.ef{grid-template-columns:1fr}}
+</style>
+<section class="band" id="efiora"><div class="wrap">
+  <div class="ef">
+    <div>
+      <h2>Efiora: IA que trabaja para tu negocio.</h2>
+      <p>Cofundé Efiora con mis socios David y Karen. Creamos agentes de IA, automatizaciones y páginas web para que las empresas vendan más y pierdan menos tiempo. Yo lidero el marketing y la integración con los clientes.</p>
+      <p>Estamos arrancando y buscando nuestros primeros negocios aliados. Si tienes una empresa con tareas que se repiten todos los días, hablemos.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" style="background:#140d07;color:#f6e3d1" href="https://www.efioraagency.com">Conoce Efiora</a><a class="btn" href="#contacto">Quiero automatizar mi negocio</a></div>
+    </div>
+    <ul>
+      <li><b>Agentes de IA</b> que responden y atienden clientes</li>
+      <li><b>Automatizaciones</b> que conectan tus herramientas</li>
+      <li><b>Páginas web</b> pensadas para vender</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.filt{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 24px}
+.filt button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pj{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .2s,border-color .2s}
+.pj:hover{transform:translateY(-4px);border-color:var(--cu)}
+.pj img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#fff;display:block}
+.pj div{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pj h3{font-size:19px}.pj p{color:var(--mute);font-size:15px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg2);color:var(--mute)}
+.more{margin-top:26px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="proyectos" style="background:var(--bg2)"><div class="wrap">
+  <h2>Proyectos</h2>
+  <p class="lead">Lo que he diseñado, construido y documentado en la universidad y por mi cuenta. Cada uno tiene su código y su explicación en GitHub.</p>
+  <div class="filt" role="group" aria-label="Filtrar proyectos">
+    <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+    <button type="button" data-f="embebidos" aria-pressed="false">Embebidos</button>
+    <button type="button" data-f="analoga" aria-pressed="false">Análoga e instrumentación</button>
+    <button type="button" data-f="software" aria-pressed="false">Software y web</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="more"><a class="btn" href="https://github.com/Serrato5">Ver los 20+ proyectos en GitHub</a></p>
+</div></section>
+
+<style>
+.soc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.soc a{display:flex;flex-direction:column;gap:4px;padding:20px;border:1px solid var(--line);border-radius:18px;text-decoration:none;background:var(--card);transition:border-color .2s}
+.soc a:hover{border-color:var(--cu)}.soc b{font:700 20px "Space Grotesk",sans-serif}.soc span{color:var(--mute);font-size:15px}.soc em{font-style:normal;color:var(--cu);font-size:14px;font-weight:600}
+@media(max-width:900px){.soc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.soc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contenido"><div class="wrap">
+  <h2>Sígueme el proceso</h2>
+  <p class="lead">Comparto cómo uso la IA, mis proyectos de electrónica y lo que aprendo construyendo empresas desde cero.</p>
+  <div class="soc">
+    <a href="https://www.instagram.com/sebaserratooo"><em>Instagram</em><b>@sebaserratooo</b><span>Reels del proceso, IA y vida de estudiante-empresario.</span></a>
+    <a href="https://www.linkedin.com/in/sebaserrato"><em>LinkedIn</em><b>sebaserrato</b><span>Proyectos, experiencia y aprendizajes en detalle.</span></a>
+    <a href="https://github.com/Serrato5"><em>GitHub</em><b>Serrato5</b><span>El código y la documentación de cada proyecto.</span></a>
+    <a href="https://www.youtube.com/@sebastianserratoramirez"><em>YouTube</em><b>Sebastián Serrato</b><span>Videos largos y paso a paso de cada proyecto.</span></a>
+  </div>
+</div></section>
+
+<style>
+.ct{text-align:center;background:#0e100f;color:#f2efe9}
+.ct h2{font-size:clamp(34px,5.6vw,64px);color:#f2efe9}.ct p{margin:0 auto 26px;color:#b5b0a7}
+.ct .cta{justify-content:center}.mail{margin:22px auto 0!important;font-size:15px;overflow-wrap:anywhere}.mail button{margin-left:8px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #e0955a;background:transparent;color:#f2efe9;font:500 14px Inter,sans-serif;cursor:pointer}.ct .btn{color:#f2efe9;border-color:#e0955a}.ct .btn.fill{background:#e0955a;color:#140d07}
+footer{padding:26px max(5vw,16px);border-top:1px solid #262b28;background:#0e100f;color:#8d8981;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band ct" id="contacto"><div class="wrap">
+  <h2>¿Construimos algo juntos?</h2>
+  <p>Proyectos de IA y automatización, páginas web, electrónica, colaboraciones o prácticas. Escríbeme por donde te quede más fácil.</p>
+  <div class="cta">
+    <a class="btn fill" href="mailto:serratoramirezsebastian5@gmail.com?subject=Hola%20Sebas">Escríbeme un correo</a>
+    <a class="btn" href="https://www.linkedin.com/in/sebaserrato">LinkedIn</a>
+    <a class="btn" href="https://ig.me/m/sebaserratooo">Instagram</a>
+  </div>
+  <p class="mail">serratoramirezsebastian5@gmail.com <button type="button" id="cp">Copiar</button></p>
+</div></section>
+<footer><span>© <span id="yr">2026</span> Sebastián Serrato Ramírez · Neiva, Colombia</span><span>Hecha con Claude Code y publicada en GitHub Pages</span></footer>
+
+<script>
+{
+const P=[
+ {t:"Semáforo de humedad del suelo",d:"Tarjeta para PSoC 5LP que clasifica el suelo en seco, semihúmedo o húmedo con una decisión 100 % analógica. PCB fresada en CNC.",img:"semaforo",c:"embebidos analoga",tags:["PSoC 5LP","Comparadores","PCB"],u:"semaforo-humedad-psoc5lp"},
+ {t:"Pantalla OLED controlada desde el celular",d:"ESP32 que recibe comandos por Bluetooth Low Energy desde un iPhone y los muestra en una OLED por I2C.",img:"esp32",c:"embebidos",tags:["ESP32","BLE","I2C","C++"],u:"esp32-ble-oled"},
+ {t:"Báscula de arrobas para café",d:"Celda de carga con dos cadenas en paralelo: HX711 y una analógica propia con AD620. Guarda cada pesada y avisa al completar la arroba.",img:"bascula",c:"embebidos analoga",tags:["Arduino","AD620","HX711"],u:"bascula-arrobas-cafe",fit:"contain"},
+ {t:"Telemetría de distancia en tiempo real",d:"Firmware en Arduino y aplicación de escritorio en Python por UART, con umbral de alarma ajustable.",img:"telemetria",c:"embebidos software",tags:["Arduino","Python","UART"],u:"telemetria-distancia-arduino-python"},
+ {t:"Amplificador de 4 etapas a 250 kHz",d:"Cascada de LM358 que supera los límites de ancho de banda y slew rate de un solo amplificador.",img:"amplificador",c:"analoga",tags:["LM358","Op-amps","Simulación"],u:"amplificador-4-etapas-lm358"},
+ {t:"Sonda diferencial aislada",d:"Instrumento con aislamiento galvánico para medir de 100 mV a 20 V sin poner en riesgo el osciloscopio.",img:"sonda",c:"analoga",tags:["Instrumentación","PCB SMD"],u:"sonda-diferencial-aislada"},
+ {t:"Estación agrometeorológica",d:"Diseño conceptual de la instrumentación para optimizar el riego en cultivos de café.",img:"estacion",c:"analoga",tags:["Radiometría","ET₀","ESP32"],u:"estacion-agrometeorologica"},
+ {t:"Sitio web del grupo GETI",d:"Plataforma web de varias páginas construida con Django, HTML, CSS y JavaScript.",img:"geti",c:"software",tags:["Django","Python","Web"],u:"web-geti-django"},
+ {t:"Calculadora de parqueadero",d:"Cobro por tipo de vehículo y horas, con tope diario, en versión de consola y versión web.",img:"parqueadero",c:"software",tags:["Python","JavaScript"],u:"calculadora-parqueadero"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const grid=document.getElementById("grid");
+const render=f=>{grid.innerHTML=P.filter(p=>f==="todos"||p.c.includes(f)).map(p=>`<a class="pj" href="https://github.com/Serrato5/${esc(p.u)}"><img src="img/${esc(p.img)}.jpg" alt="${esc(p.t)}" loading="lazy"${p.fit?' style="object-fit:contain"':''}><div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><span class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join("")}</span></div></a>`).join("")};
+render("todos");
+document.querySelectorAll(".filt button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filt button").forEach(x=>x.setAttribute("aria-pressed",x===b));render(b.dataset.f)}));
+const cp=document.getElementById("cp");cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("serratoramirezsebastian5@gmail.com");cp.textContent="¡Copiado!"}catch(e){cp.textContent="Selecciónalo y cópialo"}});
+document.getElementById("yr").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
